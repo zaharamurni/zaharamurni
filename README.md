@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Zahara Murni 👋
 
-<!--
-**zaharamurni/zaharamurni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Telecommunications Systems student at Universitas Pendidikan Indonesia with interests in IoT, Networking, Cloud Computing, and Digital Innovation.
 
-Here are some ideas to get you started:
+## About Me
+- 🎓 Telecommunications Systems Student
+- ☁️ Google Cloud Computing Foundation Certified
+- 🌐 Interested in Networking and Cloud Technologies
+- 🔬 Working on IoT-based monitoring systems
+- 📚 Laboratory Assistant for Digital Signal Processing Practicum
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+- IoT Development
+- ESP32
+- Arduino IDE
+- Networking
+- Cisco Packet Tracer
+- Cloud Computing
+- Python
+- Data Analysis
+
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/zaharamurni/
